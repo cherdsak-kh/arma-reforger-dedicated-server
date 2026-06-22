@@ -48,7 +48,7 @@ echo     3.  Start Server  (Auto-Restart Watchdog)
 echo.
 echo   [ MAINTENANCE ]
 echo     4.  Backup Saves   -^> saves\backups
-echo     5.  Archive Logs   -^> saves\logs
+echo     5.  Archive Logs   -^> saves\backups
 echo     6.  Edit Config    (Notepad)
 echo     7.  Validate Config (JSON syntax check)
 echo     8.  View Latest Log
