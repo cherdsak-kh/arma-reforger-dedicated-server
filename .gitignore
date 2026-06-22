@@ -1,0 +1,33 @@
+# ============================================================
+#  Arma Reforger dedicated server - what NOT to upload
+# ============================================================
+
+# --- Secrets: real config with live passwords (use config.example.json instead) ---
+config_saved.json
+*.local.json
+
+# --- Dedicated server binaries (~11 GB) - reinstall via Server_Manager.bat option 1 ---
+/arma_reforger/
+
+# --- SteamCMD toolchain - bootstrapped automatically by the .bat ---
+/steamcmd/
+
+# --- Runtime data under saves/ : logs, profile/saves, downloaded mods, backups ---
+#     Keep the empty folder skeleton (.gitkeep), ignore everything inside.
+/saves/**
+!/saves/
+!/saves/addons/
+!/saves/logs/
+!/saves/profile/
+!/saves/backups/
+!/saves/addons/.gitkeep
+!/saves/logs/.gitkeep
+!/saves/profile/.gitkeep
+!/saves/backups/.gitkeep
+
+# --- OS / editor cruft ---
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+.DS_Store

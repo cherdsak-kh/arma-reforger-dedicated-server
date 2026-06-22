@@ -1,0 +1,73 @@
+{
+  "bindAddress": "0.0.0.0",
+  "bindPort": 2001,
+  "publicAddress": "",
+  "publicPort": 2001,
+  "a2s": {
+    "address": "0.0.0.0",
+    "port": 17777
+  },
+  "rcon": {
+    "address": "0.0.0.0",
+    "port": 19999,
+    "password": "",
+    "permission": "admin",
+    "blacklist": [],
+    "whitelist": [],
+    "maxClients": 5
+  },
+  "game": {
+    "name": "Elite Gaming Society - Realism PvE / Hardcore Roleplay",
+    "password": "",
+    "passwordAdmin": "",
+    "admins": [],
+    "scenarioId": "{2BBBE828037C6F4B}Missions/22_GM_Arland.conf",
+    "maxPlayers": 64,
+    "visible": true,
+    "crossPlatform": false,
+    "supportedPlatforms": [
+      "PLATFORM_PC"
+    ],
+    "gameProperties": {
+      "serverMaxViewDistance": 1600,
+      "serverMinGrassDistance": 50,
+      "networkViewDistance": 1500,
+      "disableThirdPerson": false,
+      "fastValidation": true,
+      "battlEye": true,
+      "VONDisableUI": false,
+      "VONDisableDirectSpeechUI": false,
+      "VONCanTransmitCrossFaction": false,
+      "persistence": {
+        "autoSaveInterval": 10,
+        "hiveId": 0,
+        "databases": {},
+        "storages": {}
+      },
+      "missionHeader": {}
+    },
+    "mods": [
+      {
+        "modId": "6984618B13335432",
+        "name": "EGS Scenario Pack"
+      },
+      {
+        "modId": "606B100247F5C709",
+        "name": "Bacon Loadout Editor"
+      }
+    ],
+    "modsRequiredByDefault": true
+  },
+  "operating": {
+    "lobbyPlayerSynchronise": true,
+    "playerSaveTime": 120,
+    "aiLimit": -1,
+    "slotReservationTimeout": 60,
+    "disableServerShutdown": false,
+    "disableCrashReporter": false,
+    "disableAI": false,
+    "joinQueue": {
+      "maxSize": 0
+    }
+  }
+}
