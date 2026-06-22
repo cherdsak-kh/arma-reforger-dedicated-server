@@ -59,11 +59,4 @@ of the `.bat`.
 
 ## Notes / things to verify
 
-- **`publicAddress` is empty.** Fine for LAN/auto-detect. For a public internet
-  server that won't appear, set it to your public IPv4.
-- **Mod IDs `1337C0DE5DABBEEF` (RHS Content Pack 01) and `BADC0DEDABBEDA5E`
-  (RHS Content Pack 02)** look like placeholder/leetspeak IDs rather than real
-  Workshop IDs. Verify them against the in-game Workshop before relying on them —
-  an invalid mod ID can block the server from loading mods.
-- `crossPlatform` is `false` / PC-only. Set `true` + add `PLATFORM_XBL` /
-  `PLATFORM_PSN` to `supportedPlatforms` if you want console crossplay.
+- ...
