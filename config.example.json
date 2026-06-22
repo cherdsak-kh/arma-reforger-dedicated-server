@@ -17,7 +17,7 @@
     "maxClients": 5
   },
   "game": {
-    "name": "Elite Gaming Society - Realism PvE / Hardcore Roleplay",
+    "name": "Server Name",
     "password": "",
     "passwordAdmin": "",
     "admins": [],
@@ -46,16 +46,7 @@
       },
       "missionHeader": {}
     },
-    "mods": [
-      {
-        "modId": "6984618B13335432",
-        "name": "EGS Scenario Pack"
-      },
-      {
-        "modId": "606B100247F5C709",
-        "name": "Bacon Loadout Editor"
-      }
-    ],
+    "mods": [],
     "modsRequiredByDefault": true
   },
   "operating": {
