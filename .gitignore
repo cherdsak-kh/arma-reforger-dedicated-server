@@ -2,6 +2,9 @@
 #  Arma Reforger dedicated server - what NOT to upload
 # ============================================================
 
+# --- Local-only docs ---
+CLAUDE.md
+
 # --- Secrets: real config with live passwords (use config.example.json instead) ---
 config_saved.json
 *.local.json
