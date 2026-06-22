@@ -19,6 +19,9 @@ All management is done through **`Server_Manager.bat`** (double-click to run).
 
 ## First-time setup
 
+0. **Create your config from the template** (the real config is gitignored):
+   copy `config.example.json` to `config_saved.json`, then fill in your
+   `password`, `passwordAdmin`, `rcon.password`, and your Steam ID in `admins`.
 1. Run `Server_Manager.bat`.
 2. Choose **1 — Install / Update Server**. This downloads the dedicated server
    (AppID 1874900, several GB) into `arma_reforger\`. SteamCMD is already
